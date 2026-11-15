@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-08T20:24:18Z",
+ "updatedAt": "2026-11-15T20:24:31Z",
  "source": {
   "folderId": "1Kr4L3IoSqlhnVIm56SdikhOI8EXJNE7V",
   "name": "プラトン・ガリレオ共通.（参考書）毎日課題",
   "url": "https://drive.google.com/drive/folders/1Kr4L3IoSqlhnVIm56SdikhOI8EXJNE7V"
  },
- "count": 306,
+ "count": 308,
  "books": [
   {
    "id": "1JFg81KrxWq-OYrTz9n9oMjdNffwi9AvL",
@@ -1044,6 +1044,13 @@
    "url": "https://drive.google.com/file/d/17FNRTEUpL0X1uMaiaziXO3wB2gVFo4vR/view"
   },
   {
+   "id": "1nTYJ7lM38JwOS6llXgs9ZfeL3d87fKIf",
+   "name": "新･物理入門問題演習",
+   "subject": "物理",
+   "path": "理科／物理基礎・物理",
+   "url": "https://drive.google.com/file/d/1nTYJ7lM38JwOS6llXgs9ZfeL3d87fKIf/view"
+  },
+  {
    "id": "1FegLlq0g-DplXeNnkE4y6L9IYXxBzIaE",
    "name": "橋元の物理基礎をはじめからていねいに",
    "subject": "物理",
@@ -1070,6 +1077,13 @@
    "subject": "物理",
    "path": "理科／物理基礎・物理",
    "url": "https://drive.google.com/file/d/110jqydqDFPgqfEELHLisJZA2WtQi_rio/view"
+  },
+  {
+   "id": "18aYb2KR2mmI9-50K7xMPo36aNYSxBshK",
+   "name": "物理 理系上級問題集",
+   "subject": "物理",
+   "path": "理科／物理基礎・物理",
+   "url": "https://drive.google.com/file/d/18aYb2KR2mmI9-50K7xMPo36aNYSxBshK/view"
   },
   {
    "id": "15S6diG70MY4Y7d6eofgsPh_JttnU9kJO",
