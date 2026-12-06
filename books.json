@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-29T20:24:35Z",
+ "updatedAt": "2026-12-06T20:24:06Z",
  "source": {
   "folderId": "1Kr4L3IoSqlhnVIm56SdikhOI8EXJNE7V",
   "name": "プラトン・ガリレオ共通.（参考書）毎日課題",
   "url": "https://drive.google.com/drive/folders/1Kr4L3IoSqlhnVIm56SdikhOI8EXJNE7V"
  },
- "count": 308,
+ "count": 311,
  "books": [
   {
    "id": "1JFg81KrxWq-OYrTz9n9oMjdNffwi9AvL",
@@ -547,6 +547,13 @@
    "url": "https://drive.google.com/file/d/1Jx0d1-s0pG2Y6t8_SzbO9-pKHFZZ_aYD/view"
   },
   {
+   "id": "1cS2AwDXFAWJ_UaKh-JAED2fRB8Ep3KZC",
+   "name": "東大の理系数学25カ年[第13版]",
+   "subject": "数学",
+   "path": "数学／理系数学",
+   "url": "https://drive.google.com/file/d/1cS2AwDXFAWJ_UaKh-JAED2fRB8Ep3KZC/view"
+  },
+  {
    "id": "1ZA43T_IoHo5PSQOGGX5FaYxktl1Ds6a_DzzBAWtsF9k",
    "name": "理系数学入試の核心. 標準編",
    "subject": "数学",
@@ -925,6 +932,13 @@
    "url": "https://drive.google.com/file/d/1i9UGzqNaU9qiqi0NHGvBr7bkieDoo29S/view"
   },
   {
+   "id": "1DAvdPCH5JdTqkl6aFaXlp15LGyZ7ZXy2",
+   "name": "東大の化学25カ年[第10版]",
+   "subject": "化学",
+   "path": "理科／化学基礎・化学",
+   "url": "https://drive.google.com/file/d/1DAvdPCH5JdTqkl6aFaXlp15LGyZ7ZXy2/view"
+  },
+  {
    "id": "1zEmas75HI4NrypYswjFkZe4eNdNjQU0k",
    "name": "短期完成大学入学共通テスト対策 化学基礎",
    "subject": "化学",
@@ -1049,6 +1063,13 @@
    "subject": "物理",
    "path": "理科／物理基礎・物理",
    "url": "https://drive.google.com/file/d/1nTYJ7lM38JwOS6llXgs9ZfeL3d87fKIf/view"
+  },
+  {
+   "id": "14LeQSUKsDOCYoeDJ2tCcz9hykkQJ_dMn",
+   "name": "東大の物理25カ年[第10版]",
+   "subject": "物理",
+   "path": "理科／物理基礎・物理",
+   "url": "https://drive.google.com/file/d/14LeQSUKsDOCYoeDJ2tCcz9hykkQJ_dMn/view"
   },
   {
    "id": "1FegLlq0g-DplXeNnkE4y6L9IYXxBzIaE",
